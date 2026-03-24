@@ -1,2 +1,2 @@
-# الى لقتيتي شي خطأ ممكن تفطيه ليا وغنلصلحو 👇
+# I'm your friend in class.👇 
 haroual.a211@ucd.ac.ma
